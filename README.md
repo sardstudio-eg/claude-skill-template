@@ -25,6 +25,8 @@ A small working template for **agent skills** — the `SKILL.md` files that Clau
 - Free download, with the same files packaged as a ZIP: [قالب مهارة جاهز (SKILL.md) — مجانًا](https://sardstudio.gumroad.com/l/skill-template)
 - Ready-made skills for Arabic content work, KDP and Notion: [Skills Library Bundle](https://sardstudio.gumroad.com/l/skills-library-bundle)
 
+The paid packs on Gumroad are separate products with their own terms; this repository is not part of them.
+
 ## License
 
 MIT — use it, change it, ship it, including in client work. Keep the copyright notice.
