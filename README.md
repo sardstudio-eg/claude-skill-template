@@ -1,6 +1,6 @@
 # SKILL.md template for Claude Code and Codex
 
-A small working template for **agent skills** — the `SKILL.md` files that Claude Code and Codex load when a request matches their description — plus one complete example skill you can copy and change.
+A small working template for **agent skills** — the `SKILL.md` files that Claude Code, Codex and Cursor load when a request matches their description — plus one complete example skill you can copy and change.
 
 - `skill-template/SKILL.md` — the template: front matter and the four sections that decide whether a skill loads and behaves.
 - `skill-template/references/` — two example reference files a skill can pull in.
@@ -11,6 +11,7 @@ A small working template for **agent skills** — the `SKILL.md` files that Clau
 1. Copy the skill folder you want into your skills directory:
    - Claude Code: `.claude/skills/<skill-name>/SKILL.md`
    - Codex: `.agents/skills/<skill-name>/SKILL.md`
+   - Cursor: `.cursor/skills/<skill-name>/SKILL.md` (Cursor also reads `.agents/skills/`)
 2. Ask for the task normally. The skill loads when its description matches the request.
 
 ## What makes a skill actually work
