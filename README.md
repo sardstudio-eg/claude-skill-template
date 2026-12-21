@@ -9,9 +9,9 @@ A small working template for **agent skills** — the `SKILL.md` files that Clau
 ## Install
 
 1. Copy the skill folder you want into your skills directory:
-   - Claude Code: `.claude/skills/<skill-name>/SKILL.md`
-   - Codex: `.agents/skills/<skill-name>/SKILL.md`
-   - Cursor: `.cursor/skills/<skill-name>/SKILL.md` (Cursor also reads `.agents/skills/`)
+   - Claude Code: `.claude/skills/my-skill/SKILL.md`
+   - Codex: `.agents/skills/my-skill/SKILL.md`
+   - Cursor: `.cursor/skills/my-skill/SKILL.md` (Cursor also reads `.agents/skills/`)
 2. Ask for the task normally. The skill loads when its description matches the request.
 
 ## What makes a skill actually work
